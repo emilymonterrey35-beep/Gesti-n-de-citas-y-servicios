@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36908.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Gestión de citas y servicios", "Gestión de citas y servicios.csproj", "{556918D6-170D-4872-8B7C-1C38815D5B0F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{556918D6-170D-4872-8B7C-1C38815D5B0F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{556918D6-170D-4872-8B7C-1C38815D5B0F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{556918D6-170D-4872-8B7C-1C38815D5B0F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{556918D6-170D-4872-8B7C-1C38815D5B0F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {49008210-16D8-4291-B79A-1B4C827F6C68}
+	EndGlobalSection
+EndGlobal
